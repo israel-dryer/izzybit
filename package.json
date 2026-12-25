@@ -1,8 +1,8 @@
 {
-  "name": "tallypad",
+  "name": "izzybit",
   "version": "0.3.0",
   "author": "Israel Dryer",
-  "homepage": "https://tallypad.net/",
+  "homepage": "https://izzybit.com/",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -68,5 +68,5 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.9.0"
   },
-  "description": "A launcher for various game scorecards"
+  "description": "A launcher for my personal apps"
 }

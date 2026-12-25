@@ -1,0 +1,30 @@
+export interface LauncherApp {
+  id: string;
+  name: string;
+  description: string;
+  /** Square image, 512px, in assets/launcher-icons. */
+  icon: string;
+  /** Background behind the icon on tablet and desktop cards. */
+  color: string;
+  url: string;
+}
+
+/** Apps in the order they appear in the launcher. */
+export const APPS: LauncherApp[] = [
+  {
+    id: 'catan-dice',
+    name: 'Catan Dice',
+    description: 'Dice roller and stats tracker for Catan',
+    icon: 'assets/launcher-icons/catan-dice.png',
+    color: '#782B2F',
+    url: 'https://catan.izzybit.com'
+  },
+  {
+    id: 'greed',
+    name: 'Greed',
+    description: 'Score tracker for the Greed dice game',
+    icon: 'assets/launcher-icons/greed.png',
+    color: '#1A5F2A',
+    url: 'https://greed.izzybit.com'
+  }
+];

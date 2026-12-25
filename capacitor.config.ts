@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'net.tallypad',
-  appName: 'tallypad',
+  appId: 'com.izzybit',
+  appName: 'izzybit',
   webDir: 'www'
 };
 

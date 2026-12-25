@@ -1,41 +1,42 @@
-/* tallypad warm (amber) theme - dark mode only */
+/* IzzyBit theme (see branding/README.md) - dark mode only */
 
 :root {
   /* -----------------------------
-     Tallypad brand tokens
+     IzzyBit brand tokens
   ----------------------------- */
-  --tp-amber-700: #B45309;
-  --tp-amber-600: #D97706;
-  --tp-amber-500: #F59E0B;
-  --tp-amber-400: #FBBF24;
-  --tp-amber-200: #FDE68A;
-  --tp-amber-100: #FFEDD5;
+  --ib-blue-700: #3F6FA8;
+  --ib-blue-600: #6D9CD1;
+  --ib-blue-500: #8FB8E8;
+  --ib-blue-400: #ABCAEF;
+  --ib-blue-200: #CFE1F6;
+  --ib-blue-100: #E5EFFA;
+  --ib-sand: #E9C582;
 
   /* -----------------------------
      Neutral surfaces (dark)
   ----------------------------- */
-  --tp-bg: #0F141A;
-  --tp-surface: #141A22;
-  --tp-surface-2: #202833;
-  --tp-surface-3: #26303C;
-  --tp-titlebar-bg: #0C1116;
+  --ib-bg: #1B1F29;
+  --ib-surface: #222733;
+  --ib-surface-2: #2A3140;
+  --ib-surface-3: #343D4F;
+  --ib-titlebar-bg: #12151C;
 
-  --tp-text: #E5E7EB;
-  --tp-text-2: #CBD5E1;
-  --tp-text-3: #94A3B8;
+  --ib-text: #D8DEE9;
+  --ib-text-2: #B8C1D1;
+  --ib-text-3: #94A3B8;
 
-  --tp-outline: #6B7280;
-  --tp-outline-variant: #374151;
+  --ib-outline: #6B7280;
+  --ib-outline-variant: #374151;
 
   /* ============================================================
      Material-ish tokens (md-*)
   ============================================================ */
-  --md-primary: var(--tp-amber-500);
-  --md-surfaceTint: var(--tp-amber-500);
+  --md-primary: var(--ib-blue-500);
+  --md-surfaceTint: var(--ib-blue-500);
   --md-onPrimary: #1F2937;
 
-  --md-primaryContainer: #92400E;
-  --md-onPrimaryContainer: var(--tp-amber-100);
+  --md-primaryContainer: #2F5480;
+  --md-onPrimaryContainer: var(--ib-blue-100);
 
   --md-secondary: #9CA3AF;
   --md-onSecondary: #111827;
@@ -52,29 +53,29 @@
   --md-errorContainer: #93000A;
   --md-onErrorContainer: #FFDAD6;
 
-  --md-background: var(--tp-bg);
-  --md-onBackground: var(--tp-text);
+  --md-background: var(--ib-bg);
+  --md-onBackground: var(--ib-text);
 
-  --md-surface: var(--tp-bg);
-  --md-onSurface: var(--tp-text);
+  --md-surface: var(--ib-bg);
+  --md-onSurface: var(--ib-text);
 
   --md-surfaceVariant: #374151;
   --md-onSurfaceVariant: #CBD5E1;
 
-  --md-outline: var(--tp-outline);
-  --md-outlineVariant: var(--tp-outline-variant);
+  --md-outline: var(--ib-outline);
+  --md-outlineVariant: var(--ib-outline-variant);
 
   --md-shadow: #000000;
   --md-scrim: #000000;
 
   --md-inverseSurface: #E5E7EB;
   --md-inverseOnSurface: #111827;
-  --md-inversePrimary: var(--tp-amber-600);
+  --md-inversePrimary: var(--ib-blue-600);
 
-  --md-primaryFixed: var(--tp-amber-100);
-  --md-onPrimaryFixed: #2A1608;
-  --md-primaryFixedDim: var(--tp-amber-200);
-  --md-onPrimaryFixedVariant: #7C2D12;
+  --md-primaryFixed: var(--ib-blue-100);
+  --md-onPrimaryFixed: #0E2238;
+  --md-primaryFixedDim: var(--ib-blue-200);
+  --md-onPrimaryFixedVariant: #2B4F7C;
 
   --md-secondaryFixed: #E5E7EB;
   --md-onSecondaryFixed: #111827;
@@ -86,7 +87,7 @@
   --md-tertiaryFixedDim: #CBD5E1;
   --md-onTertiaryFixedVariant: #334155;
 
-  --md-surfaceDim: var(--tp-bg);
+  --md-surfaceDim: var(--ib-bg);
   --md-surfaceBright: #1F2937;
   --md-surfaceContainerLowest: #070B12;
   --md-surfaceContainerLow: #0F172A;
@@ -97,12 +98,12 @@
   /* ============================================================
      Ionic tokens (ion-*)
   ============================================================ */
-  --ion-color-primary: var(--tp-amber-500);
-  --ion-color-primary-rgb: 245, 158, 11;
+  --ion-color-primary: var(--ib-blue-500);
+  --ion-color-primary-rgb: 143, 184, 232;
   --ion-color-primary-contrast: #111827;
   --ion-color-primary-contrast-rgb: 17, 24, 39;
-  --ion-color-primary-shade: var(--tp-amber-600);
-  --ion-color-primary-tint: #FBBF24;
+  --ion-color-primary-shade: var(--ib-blue-600);
+  --ion-color-primary-tint: #ABCAEF;
 
   --ion-color-secondary: #9CA3AF;
   --ion-color-secondary-rgb: 156, 163, 175;
@@ -139,36 +140,36 @@
   --ion-color-danger-shade: #DC2626;
   --ion-color-danger-tint: #F87171;
 
-  --ion-color-light: var(--tp-surface-2);
-  --ion-color-light-rgb: 32, 40, 51;
+  --ion-color-light: var(--ib-surface-2);
+  --ion-color-light-rgb: 42, 49, 64;
   --ion-color-light-contrast: #FFFFFF;
   --ion-color-light-contrast-rgb: 255, 255, 255;
   --ion-color-light-shade: #111827;
   --ion-color-light-tint: #334155;
 
-  --ion-color-medium: var(--tp-outline);
+  --ion-color-medium: var(--ib-outline);
   --ion-color-medium-rgb: 107, 114, 128;
   --ion-color-medium-contrast: #111827;
   --ion-color-medium-contrast-rgb: 17, 24, 39;
   --ion-color-medium-shade: #4B5563;
   --ion-color-medium-tint: #9CA3AF;
 
-  --ion-color-dark: var(--tp-text);
-  --ion-color-dark-rgb: 229, 231, 235;
+  --ion-color-dark: var(--ib-text);
+  --ion-color-dark-rgb: 216, 222, 233;
   --ion-color-dark-contrast: #111827;
   --ion-color-dark-contrast-rgb: 17, 24, 39;
   --ion-color-dark-shade: #CBD5E1;
   --ion-color-dark-tint: #F3F4F6;
 
-  --ion-background-color: var(--tp-bg);
-  --ion-background-color-rgb: 15, 20, 26;
+  --ion-background-color: var(--ib-bg);
+  --ion-background-color-rgb: 27, 31, 41;
 
-  --ion-text-color: var(--tp-text);
-  --ion-text-color-rgb: 229, 231, 235;
+  --ion-text-color: var(--ib-text);
+  --ion-text-color-rgb: 216, 222, 233;
 
-  --ion-item-background: var(--tp-surface);
+  --ion-item-background: var(--ib-surface);
   --ion-border-color: var(--md-outlineVariant);
-  --ion-item-border-color: var(--tp-surface-2);
+  --ion-item-border-color: var(--ib-surface-2);
 
   /* Platform-specific adjustments */
   ion-toolbar {
@@ -176,20 +177,20 @@
   }
 
   .md {
-    --ion-item-border-color: var(--tp-surface-2);
+    --ion-item-border-color: var(--ib-surface-2);
     --ion-backdrop-opacity: 0.4;
     --ion-toolbar-segment-color-checked: var(--md-primary);
     --ion-toolbar-segment-indicator-color: var(--md-primary);
   }
 
   .ios {
-    --ion-toolbar-segment-background: var(--tp-surface);
+    --ion-toolbar-segment-background: var(--ib-surface);
     --ion-toolbar-segment-color-checked: var(--md-onPrimary);
     --ion-toolbar-segment-indicator-color: var(--md-primary);
     --ion-backdrop-opacity: 0.5;
 
     ion-note {
-      color: var(--tp-text-3);
+      color: var(--ib-text-3);
     }
   }
 }

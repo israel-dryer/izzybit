@@ -1,51 +1,31 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>Tallypad</ion-title>
-  </ion-toolbar>
-</ion-header>
-
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tallypad</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <main class="page">
+    <header class="intro">
+      <h1 class="brand">
+        <img class="brand-icon" src="assets/brand/icon.svg" alt="" />
+        <img class="brand-word" src="assets/brand/wordmark.svg" alt="izzybit" />
+        <span class="brand-cursor" aria-hidden="true"></span>
+      </h1>
+      <p>Small apps, all in one place.</p>
+    </header>
 
-  <!-- Hero Section with Brand -->
-  <div class="tp-hero">
-    <div class="tp-hero-icon">
-      <img src="assets/app-icons/branded-icon.png" alt="Tallypad" />
-    </div>
-    <p class="tp-hero-text">
-      Your collection of game companions. Track scores, roll dice, and keep stats for your favorite tabletop games.
-    </p>
-  </div>
-
-  <!-- Apps Section -->
-  <div class="tp-section">
-    <ion-list class="tp-app-list" lines="none">
+    <ul class="apps">
       @for (app of apps; track app.id) {
-        <ion-item
-          class="tp-app-item ion-activatable"
-          button
-          [detail]="false"
-          (click)="launchApp(app)">
-          <ion-avatar slot="start" class="tp-app-icon">
-            <img [src]="app.icon" [alt]="app.name" />
-          </ion-avatar>
-          <ion-label>
-            <h3>{{ app.name }}</h3>
-            <p>{{ app.description }}</p>
-          </ion-label>
-          <ion-icon name="chevron-forward" slot="end" class="tp-chevron"></ion-icon>
-          <ion-ripple-effect></ion-ripple-effect>
-        </ion-item>
+        <li>
+          <a class="app" [href]="app.url">
+            <span class="app-art" [style.--app-color]="app.color">
+              <img [src]="app.icon" alt="" />
+            </span>
+            <span class="app-text">
+              <span class="app-name">{{ app.name }}</span>
+              <span class="app-description">{{ app.description }}</span>
+            </span>
+            <ion-icon name="chevron-forward" aria-hidden="true"></ion-icon>
+          </a>
+        </li>
       }
-    </ion-list>
-  </div>
+    </ul>
 
-  <!-- Footer -->
-  <div class="tp-footer">
-    <ion-note>v{{ version }}</ion-note>
-  </div>
+    <footer>v{{ version }}</footer>
+  </main>
 </ion-content>
