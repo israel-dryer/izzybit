@@ -1,7 +1,7 @@
 {
   "name": "IzzyBit",
   "short_name": "IzzyBit",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Apps by Israel Dryer, including Catan Dice, Greed and Flip 7.",
   "start_url": "/",
   "display": "standalone",
