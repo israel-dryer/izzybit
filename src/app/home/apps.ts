@@ -34,5 +34,13 @@ export const APPS: LauncherApp[] = [
     icon: 'assets/launcher-icons/flip-seven.png',
     color: '#1F5FBF',
     url: 'https://flipseven.izzybit.com'
+  },
+  {
+    id: 'steps',
+    name: 'Steps',
+    description: 'Log your daily steps and see your trends',
+    icon: 'assets/launcher-icons/steps.png',
+    color: '#1A1A2E',
+    url: 'https://steps.izzybit.com'
   }
 ];
