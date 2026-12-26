@@ -1,4 +1,4 @@
-![izzybit: Small apps, all in one place.](branding/social/github-preview-1280x640.png)
+![izzybit: Apps by Israel Dryer](branding/social/github-preview-1280x640.png)
 
 # IzzyBit
 

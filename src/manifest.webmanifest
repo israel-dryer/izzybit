@@ -2,7 +2,7 @@
   "name": "IzzyBit",
   "short_name": "IzzyBit",
   "version": "0.3.1",
-  "description": "Small apps, all in one place.",
+  "description": "Apps by Israel Dryer, including Catan Dice and Greed.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1B1F29",

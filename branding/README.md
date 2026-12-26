@@ -1,6 +1,8 @@
 # izzybit brand kit
 
-Seven lit bits on a 3 by 3 grid. At that size, I and Z are the same shape.
+The name is Izzy, a nickname, plus bit, for digital. The logo is seven lit bits on a 3 by 3 grid. At that size, I and Z are the same shape.
+
+The tagline is **Apps by Israel Dryer**.
 
 Write the name in lowercase, **izzybit**, wherever it appears as a logo. In running text, use IzzyBit.
 
