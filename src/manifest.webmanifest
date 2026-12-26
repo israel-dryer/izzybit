@@ -1,7 +1,7 @@
 {
   "name": "IzzyBit",
   "short_name": "IzzyBit",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Small apps, all in one place.",
   "start_url": "/",
   "display": "standalone",
