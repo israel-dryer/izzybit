@@ -10,6 +10,7 @@ The home page for my personal apps at [izzybit.com](https://izzybit.com). It wor
 |---|---|---|
 | [Catan Dice](https://catan.izzybit.com) | Dice roller and stats tracker for Catan | [catan-dice](https://github.com/israel-dryer/catan-dice) |
 | [Greed](https://greed.izzybit.com) | Score tracker for the Greed dice game | [greed](https://github.com/israel-dryer/greed) |
+| [Flip 7](https://flipseven.izzybit.com) | Score tracker for the Flip 7 card game | [flip-seven](https://github.com/israel-dryer/flip-seven) |
 
 Each app has its own repo and is hosted separately. This one only links to them.
 

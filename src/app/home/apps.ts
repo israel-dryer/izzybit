@@ -26,5 +26,13 @@ export const APPS: LauncherApp[] = [
     icon: 'assets/launcher-icons/greed.png',
     color: '#1A5F2A',
     url: 'https://greed.izzybit.com'
+  },
+  {
+    id: 'flip-seven',
+    name: 'Flip 7',
+    description: 'Score tracker for the Flip 7 card game',
+    icon: 'assets/launcher-icons/flip-seven.png',
+    color: '#1F5FBF',
+    url: 'https://flipseven.izzybit.com'
   }
 ];
